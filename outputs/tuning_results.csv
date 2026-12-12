@@ -1,0 +1,4 @@
+method,cv_f1,best_settings
+Grid search,0.7358,"{'max_depth': 14, 'min_samples_leaf': 10}"
+Random search,0.7355,"{'max_depth': 10, 'min_samples_leaf': 2}"
+Bayesian optimisation,0.7334,"{'max_depth': 18, 'min_samples_leaf': 11}"

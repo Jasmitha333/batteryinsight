@@ -1,0 +1,6 @@
+XJTU lithium-ion battery dataset (2024), processed feature files.
+Authors: Wang Fujin and co-authors, Xi'an Jiaotong University.
+Paper: Physics-informed neural network for lithium-ion battery degradation stable
+modeling and prognosis, Nature Communications (2024). https://www.nature.com/articles/s41467-024-48779-z
+Dataset record: https://zenodo.org/records/10963339  (CC BY 4.0)
+Files copied unchanged from https://github.com/wang-fujin/PINN4SOH  (data/XJTU data)

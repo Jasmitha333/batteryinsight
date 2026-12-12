@@ -1,0 +1,20 @@
+feature,mutual_information
+Cycle number,0.8933752183473178
+CV / CC time ratio,0.8897530843464443
+CV share of charge,0.8572258236449795
+Constant-voltage time,0.7509403197415807
+Current entropy,0.7495903803554009
+Constant-voltage charge (Ah),0.7309114877997471
+Current slope,0.6796906598342609
+Current skewness,0.33385571836144123
+Current kurtosis,0.32756933402275124
+Current std,0.30712892728559016
+Current mean,0.3064590822955582
+Voltage entropy,0.3041027644411409
+Voltage skewness,0.28243796016526623
+Voltage kurtosis,0.270761404502859
+Constant-current time,0.2579968299695148
+Voltage slope,0.2557409218830955
+Constant-current charge (Ah),0.2494426531431353
+Voltage std,0.22403072949650493
+Voltage mean,0.21568727766306406
